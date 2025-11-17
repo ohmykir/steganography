@@ -1,0 +1,6 @@
+PSNR: 90.27500300163646
+SSIM: 0.9999998849706809
+chi2_cover: [np.float64(262144.0), np.float64(262144.0), np.float64(262144.0)]
+chi2_stego: [np.float64(262040.03817749023), np.float64(262096.00302124023), np.float64(262104.0030517578)]
+p_cover: [np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+p_stego: [np.float64(0.0), np.float64(0.0), np.float64(0.0)]
